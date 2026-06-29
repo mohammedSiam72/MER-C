@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بوابة الخدمات الإلكترونية - وزارة الصحة الفلسطينية</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="css/fontscairo.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="login-page">
+
+
+    <main class="main-wrapper">
+        <div class="dashboard-grid">
+            <section class="glass-card login-section">
+
+                <a href="https://www.moh.gov.ps/portal/" class="brand2">
+                    <img class="nav-logo-img" src="img/logo.png" alt="شعار دولة فلسطين">
+
+                    <div class="text">
+                        <h1>وزارة الصحة الفلسطينية</p>
+                    </div>
+                </a>
+
+                <div class="header-area">
+                    <p>سجل دخولك كموظف، أو استخدم الدخول الموحد</p>
+                </div>
+
+                <form onsubmit="handleMockSubmit(event)" novalidate>
+                    <div class="form-group">
+                        <label for="identity">اسم المستخدم للموظف</label>
+                        <div class="field-wrapper">
+                            <input type="text" id="identity" placeholder="اسم المستخدم" required>
+                            <i class="fa-regular fa-user"></i>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">كلمة المرور</label>
+                        <div class="field-wrapper">
+                            <input type="password" id="password" placeholder="••••••••" required>
+                            <i class="fa-solid fa-lock"></i>
+                            <i class="fa-regular fa-eye password-toggle" onclick="togglePasswordView()"></i>
+                        </div>
+                    </div>
+
+                    <div class="meta-actions">
+                        <label class="check-container">
+                            <input type="checkbox" id="remember">
+                            <span>تذكر كلمة المرور</span>
+                        </label>
+                        <a href="#" class="forgot-link">نسيت كلمة المرور؟</a>
+                    </div>
+
+                    <button type="submit" class="btn-action2 btn-submit" id="submit-btn-text">
+                        <i class="fa-solid fa-right-to-bracket"></i>
+                        <span>تسجيل دخول الموظفين</span>
+                    </button>
+                </form>
+
+                <div class="divider-container">أو من خلال بوابة المواطن</div>
+
+                <a href="https://ssoidp.gov.ps/sso/module.php/core/loginuserpass.php?AuthState=_bc5e14bc6ee9a4696178bb2524388df651a07d97b9%3Ahttps%3A%2F%2Fssoidp.gov.ps%2Fsso%2Fsaml2%2Fidp%2FSSOService.php%3Fspentityid%3Dhttps%253A%252F%252Fapps.moh.gov.ps%252Fsimplesamlphp%252Fmodule.php%252Fsaml%252Fsp%252Fmetadata.php%252Fdefault-sp%26cookieTime%3D1782154862%26RelayState%3Dhttp%253A%252F%252Fapps.sehatty.ps%252Fperm%252Findex.php%252FLogsam%252Findex%252F0"
+                    class="btn-action2 btn-sso">
+                    <i class="fa-solid fa-fingerprint"></i>
+                    <span>نظام الدخول الموحد للمواطنين (SSO)</span>
+                </a>
+
+                <div class="trouble-text">
+                    <span>تواجه مشكلة تقنية؟</span> <a href="#">تقديم طلب دعم فني للأنظمة</a>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+
+
+    <script src="js/validationLogin.js"></script>
+    <script src="js/custom.js"></script>
+
+</body>
+
+</html>

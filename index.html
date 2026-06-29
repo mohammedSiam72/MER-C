@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> بوابة الخدمات الرقمية - وزارة الصحة الفلسطينية
+    </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="css/fontscairo.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <div class="top-profile-bar" id="main-bar">
+        <div class="user-side">
+            <div class="user-icon"><i class="fa-solid fa-user-tie"></i></div>
+            <div class="user-details">
+                <strong>محمد يحيى صيام</strong>
+                <span><i class="fa-regular fa-clock"></i> تسجيل الدخول: 23/06/2026 | 11:25 ص</span>
+            </div>
+
+            <!-- زر القائمة للموبايل -->
+            <button class="profile-menu-btn" onclick="toggleProfileMenu()">
+                <i class="fa-solid fa-ellipsis-vertical"></i>
+            </button>
+        </div>
+
+        <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="search-input" placeholder="ابحث عن نظام، خدمة، أو معاملة إلكترونية..."
+                oninput="filterCards()">
+        </div>
+
+        <div class="actions-side">
+            <div class="profile-menu" id="profileMenu">
+
+                <div class="btn-action" style="background:#f1f5f9; color:var(--text-muted);">
+                    <i class="fa-solid fa-id-badge"></i> 0599999999
+                </div>
+
+                <a href="change_password.html" class="btn-action btn-password">
+                    <i class="fa-solid fa-key"></i>
+                    تغيير كلمة المرور
+                </a>
+
+                <a href="#" class="btn-action btn-logout">
+                    <i class="fa-solid fa-power-off"></i>
+                    تسجيل الخروج
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+
+    <header id="main-header">
+        <a href="https://www.moh.gov.ps/portal/" class="brand">
+            <img class="nav-logo-img" src="img/logo.png" alt="شعار دولة فلسطين">
+
+            <div>
+                <h1>دولة فلسطين</h1>
+                <p>وزارة الصحة الفلسطينية - بوابة الخدمات الإلكترونية</p>
+            </div>
+        </a>
+
+        <div class="menu-btn" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="#"><i class="fa-solid fa-globe"></i> موقع الوزارة</a></li>
+                <li><a href="#"><i class="fa-solid fa-paper-plane"></i> البريد الإلكتروني</a></li>
+                <li><a href="#"><i class="fa-solid fa-network-wired"></i> HRHR</a></li>
+                <li><a href="#"><i class="fa-solid fa-envelopes-bulk"></i> المراسلات الإلكترونية</a></li>
+                <li><a href="#"><i class="fa-solid fa-sack-dollar"></i> النظام المالي القياسي</a></li>
+                <li><a href="#"><i class="fa-solid fa-users-gear"></i> ديوان الموظفين</a></li>
+                <li><a href="#"><i class="fa-solid fa-graduation-cap"></i>التدريب الإلزامي</a></li>
+
+
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+
+        <div class="tabs">
+            <button class="tab-btn active" id="btn-emp" onclick="switchTab('emp')">خدمات الموظفين</button>
+            <button class="tab-btn" id="btn-cit" onclick="switchTab('cit')">خدمات المواطنين</button>
+        </div>
+
+        <div class="grid" id="services-grid"></div>
+    </main>
+
+    <footer>
+        <p>وزارة الصحة الفلسطينية © 2026. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="js/custom.js"></script>
+</body>
+
+</html>
